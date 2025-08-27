@@ -1,0 +1,10 @@
+# N8N Configuration
+SERVICE_FQDN_N8N=http://localhost:5678
+SERVICE_URL_N8N=localhost:5678
+GENERIC_TIMEZONE=America/Sao_Paulo
+TZ=America/Sao_Paulo
+
+# PostgreSQL Configuration  
+SERVICE_USER_POSTGRES=n8n_user
+SERVICE_PASSWORD_POSTGRES=sua_senha_segura_aqui
+POSTGRES_DB=n8n
